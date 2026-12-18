@@ -1,5 +1,7 @@
 # Misure di laboratorio – cartella `meas`
 
+> **Dove sono i dati:** la cartella `meas/` (circa 3,3 GB) non è più nella repository. Si scarica da Google Drive: **[cartella meas](LINK_DRIVE_DA_INSERIRE)**. I percorsi indicati qui sotto sono relativi a quella cartella.
+
 Questo file descrive tutte le misure della cartella: cosa rappresenta ogni file, quando è stato registrato, con quale prova e con quali impostazioni. Le analisi sono nelle chat *GRAFICI MIM*, *GRAFICI STEP RESPONSE*, *GRAFICI ACCELEROMETRI* e *GRAFICI CURVE VELOCITÀ*; il riepilogo per giornata è nel documento *Log di laboratorio – chat GRAFICI*.
 
 I nomi sono stati cambiati il 14/11/2026 (quelle del 16/11 lo stesso giorno) con lo schema `<sistema>_<prova>_<parametri>_<data>_<ora>.csv`. Data e ora sono quelle dell'avvio dello script. Il nome originale di ogni file è indicato nelle tabelle (colonna *Nome originale*), così si ritrovano i riferimenti nelle chat.

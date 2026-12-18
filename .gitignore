@@ -1,0 +1,8 @@
+# Measurement data: kept on Google Drive, not in the repository (see README.md)
+meas/
+meas_*/
+*.csv
+
+# Python
+__pycache__/
+*.pyc

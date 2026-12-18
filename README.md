@@ -7,7 +7,13 @@ These scripts in particular aim to characterize PI LS270, PI LS180 and PI RS40 u
 - **LS180**: linear stage, y axis of the bench (`MAIN.axis_y`)
 - **RS40**: rotation stage (`MAIN.axis_rot`)
 
-All scripts connect to the PLC at AMS NetId `5.36.211.100.1.1`, port 851 (port 500 for the NC), IP `192.168.34.130`, and move the axes through `pylot.py`. The measurements and their description are in `meas/` and `README_MEAS.md`.
+All scripts connect to the PLC at AMS NetId `5.36.211.100.1.1`, port 851 (port 500 for the NC), IP `192.168.34.130`, and move the axes through `pylot.py`. The measurements are described in `README_MEAS.md`.
+
+## Measurements
+
+The measurement data (`meas/` folder, about 3.3 GB of CSV files) are not stored in this repository, to keep it light. Download them from Google Drive: **[meas folder](LINK_DRIVE_DA_INSERIRE)**, and put the `meas/` folder in the root of the repository if you want the paths in `README_MEAS.md` to match.
+
+New measurement folders created by the scripts (`meas*/`) are ignored by git (see `.gitignore`): upload them to the same Drive folder instead of committing them.
 
 ## Scripts
 
