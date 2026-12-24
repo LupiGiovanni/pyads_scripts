@@ -11,7 +11,7 @@ All scripts connect to the PLC at AMS NetId `5.36.211.100.1.1`, port 851 (port 5
 
 ## Measurements
 
-The measurement data (`meas/` folder, about 3.3 GB of CSV files) are not stored in this repository, to keep it light. Download them from Google Drive: **[meas folder](LINK_DRIVE_DA_INSERIRE)**, and put the `meas/` folder in the root of the repository if you want the paths in `README_MEAS.md` to match.
+The measurement data (`meas/` folder, about 3.3 GB of CSV files) are not stored in this repository, to keep it light. Download them from Google Drive: **[meas folder](https://drive.google.com/drive/folders/1-o6oGVfaMWKEyqEMj6PNWjj9Layh8HE5)**, and put the `meas/` folder in the root of the repository if you want the paths in `README_MEAS.md` to match.
 
 New measurement folders created by the scripts (`meas*/`) are ignored by git (see `.gitignore`): upload them to the same Drive folder instead of committing them.
 
